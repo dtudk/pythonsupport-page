@@ -36,9 +36,9 @@ Each operating system opens terminals in a different way.
    .. tab-item:: {{ windows }}
       :sync: windows
 
-      Search for ``powershell`` in the Windows taskbar search or
+      Search for ``Miniforge Prompt`` in the Windows taskbar search or
       press :kbd:`Win+R` buttons (simultaneously), then type
-      ``powershell`` in the small run window appearing, press :kbd:`Enter`.
+      ``Miniforge Prompt`` in the small run window appearing, press :kbd:`Enter`.
 
       This should open a **Terminal** looking *something* like this:
 

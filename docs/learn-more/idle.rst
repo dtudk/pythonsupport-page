@@ -43,7 +43,7 @@ Getting started
 
          Open up a terminal (see :ref:`here <learn-more-open-terminal>`) and type, then press :kbd:`Enter`
 
-         .. code-block:: pwsh
+         .. code-block:: batch
 
             idle
 

@@ -78,7 +78,7 @@ Only follow these troubleshooting steps if something in the previous section did
 
   Paste the following line of code to the Miniforge Prompt window and press :kbd:`Enter`:
 
-  .. code-block:: pwsh
+  .. code-block:: batch
 
      conda install python={{ python_version_recommended }} matplotlib jupyter ipykernel pandas scipy scikit-learn statsmodels uncertainties -y
 
