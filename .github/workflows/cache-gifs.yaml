@@ -27,7 +27,7 @@ jobs:
       uses: actions/cache@v6
       id: cache-gif
       with:
-        key: gifs-${{ hashFiles('docs/os/gifs/**/*.yml') }}
+        key: gifs-${{ hashFiles('docs/os/gifs/**/*.yml', 'docs/os/gifs/merge.py', 'docs/ps_configuration.toml') }}
         enableCrossOsArchive: true
         path: |
           docs/os/gifs/*/*.gif

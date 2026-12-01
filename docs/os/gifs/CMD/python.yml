@@ -41,7 +41,7 @@ records:
   - delay: 100
     content: "\r\n\e]0;C:\\Windows\\SYSTEM32\\cmd.exe - python  --version\a"
   - delay: 2000
-    content: "\e[?25lPython 3.11.6\e[7;1HC:\\Users\\python\\test>\e]0;C:\\Windows\\SYSTEM32\\cmd.exe\a\e[?25h"
+    content: "\e[?25lPython {{ python_version_full }}\e[7;1HC:\\Users\\python\\test>\e]0;C:\\Windows\\SYSTEM32\\cmd.exe\a\e[?25h"
   - delay: 3000
     content: p
   - delay: 100
@@ -57,7 +57,7 @@ records:
   - delay: 100
     content: "\r\n\e]0;C:\\Windows\\SYSTEM32\\cmd.exe - python\a"
   - delay: 2000
-    content: "Python 3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)] on win32\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n>>> "
+    content: "Python {{ python_version_full }} (tags/v{{ python_version_full }}:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)] on win32\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n>>> "
   - delay: 100
     content: e
   - delay: 100

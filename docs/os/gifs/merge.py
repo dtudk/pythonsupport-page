@@ -1,5 +1,7 @@
 import hashlib
+import re
 import sys
+import tomllib
 from pathlib import Path
 
 import yaml
@@ -15,9 +17,28 @@ hash_file = cwd / "hashes.yml"
 commands_out = sys.argv[-1]
 force = "--force" in sys.argv[1:]
 
+# Fill {{ python_version }} / {{ python_version_full }} from ps_configuration.toml
+def python_versions(config: Path) -> dict:
+    ps = tomllib.loads(config.read_text())["pythonsupport"]
+    version = ps["python-version"]["recommended"]
+    patch = "0"
+    digits = "".join(re.findall(r"python-(\d+)", ps.get("python-org-recommended", "")))
+    if digits.startswith(version.replace(".", "")):
+        patch = digits[len(version.replace(".", "")):] or "0"
+    return {
+        "{{ python_version }}": version,
+        "{{ python_version_full }}": f"{version}.{patch}",
+    }
+
+placeholders = python_versions(cwd / ".." / ".." / "ps_configuration.toml")
+
+
 def read_yaml(file: Path):
-    """Read a yaml file, and return the dictionary"""
-    return yaml.load(open(file, 'r'), Loader=Loader)
+    """Read a yaml file (with placeholders filled in), and return the dictionary"""
+    text = file.read_text()
+    for key, value in placeholders.items():
+        text = text.replace(key, value)
+    return yaml.load(text, Loader=Loader)
 
 
 def write_yaml(content: dict, file: Path):

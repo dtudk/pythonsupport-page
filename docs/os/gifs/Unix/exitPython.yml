@@ -5,7 +5,7 @@ config:
 
 records:
   - delay: 100
-    content: "Python 3.10.12 (main, Jun 11 2023, 05:26:28) [GCC 11.4.0] on linux\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n"
+    content: "Python {{ python_version_full }} (main, Jun 11 2023, 05:26:28) [GCC 11.4.0] on linux\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n"
   - delay: 100
     content: '>>> '
   - delay: 2500

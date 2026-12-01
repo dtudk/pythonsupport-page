@@ -41,7 +41,7 @@ records:
   - delay: 100
     content: 'n'
   - delay: 100
-    content: "\r\n\e[?2004l\rPython 3.10.12\r\n\e]0;python@system:~/test\e\\\e]7;file://system/home/python/test\e\\\e[?2004h\e]0;python@system: ~/test\a\e[01;32mpython@system\e[00m:\e[01;34m~/test\e[00m$ "
+    content: "\r\n\e[?2004l\rPython {{ python_version_full }}\r\n\e]0;python@system:~/test\e\\\e]7;file://system/home/python/test\e\\\e[?2004h\e]0;python@system: ~/test\a\e[01;32mpython@system\e[00m:\e[01;34m~/test\e[00m$ "
   - delay: 2500
     content: p
   - delay: 100
@@ -59,7 +59,7 @@ records:
   - delay: 100
     content: "\r\n\e[?2004l\r"
   - delay: 1000
-    content: "Python 3.10.12 (main, Jun 11 2023, 05:26:28) [GCC 11.4.0] on linux\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n"
+    content: "Python {{ python_version_full }} (main, Jun 11 2023, 05:26:28) [GCC 11.4.0] on linux\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n"
   - delay: 100
     content: '>>> '
   - delay: 2500
