@@ -19,7 +19,7 @@ Verify that your installation is successful by following these steps:
 
    .. card::
 
-      .. image:: /os/gifs/PS/conda-check-base.gif
+      .. image:: /os/gifs/MiniforgePrompt/conda-check-base.gif
          :width: 100% 
          :align: center
 

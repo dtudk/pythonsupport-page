@@ -36,13 +36,13 @@ Each operating system opens terminals in a different way.
    .. tab-item:: {{ windows }}
       :sync: windows
 
-      Search for ``Miniforge Prompt`` in the Windows taskbar search or
-      press :kbd:`Win+R` buttons (simultaneously), then type
-      ``Miniforge Prompt`` in the small run window appearing, press :kbd:`Enter`.
+      Search for ``Miniforge Prompt`` in the Windows taskbar search and press
+      :kbd:`Enter`, or open it from the Start menu.
 
-      This should open a **Terminal** looking *something* like this:
+      This should open the Miniforge Prompt looking *something* like this.
+      The ``(base)`` prefix shows that the Miniforge environment is active:
 
-      .. image:: /os/gifs/PS/terminal.gif
+      .. image:: /os/gifs/MiniforgePrompt/terminal.gif
          :width: 100%
          :align: center
 
@@ -71,11 +71,11 @@ Opening Python in a Terminal
    .. tab-item:: {{ windows }}
       :sync: windows
 
-      To launch Python using the Terminal, you can use ``python``.
+      To launch Python using the Miniforge Prompt, you can use ``python``.
 
-      This should look *something* like this in your **Terminal**:
+      This should look *something* like this in your **Miniforge Prompt**:
 
-      .. image:: /os/gifs/PS/openPython.gif
+      .. image:: /os/gifs/MiniforgePrompt/openPython.gif
          :width: 100%
          :align: center
 
@@ -101,11 +101,11 @@ Exiting Python in a Terminal
    .. tab-item:: {{ windows }}
       :sync: windows
 
-      To exit Python in your Terminal you can use ``exit()``
+      To exit Python in the Miniforge Prompt you can use ``exit()``
 
-      This should look *something* like this in your **Terminal**:
+      This should look *something* like this in your **Miniforge Prompt**:
 
-      .. image:: /os/gifs/PS/exitPython.gif
+      .. image:: /os/gifs/MiniforgePrompt/exitPython.gif
          :width: 100%
          :align: center
 
@@ -138,11 +138,11 @@ Running a Python script in the Terminal
    .. tab-item:: {{ windows }}
       :sync: windows
 
-      To run a Python script using the terminal, you can use ``python`` + ``space`` + ``absolute path of your script``.
+      To run a Python script using the Miniforge Prompt, you can use ``python`` + ``space`` + ``absolute path of your script``.
 
-      For example, if you wanted to run a script that has the absolute path ``C:\Users\python\test\helloWorld.py`` containing only the line ``print("Hello World")``, this should look *something* like this in your **Terminal**:
+      For example, if you wanted to run a script that has the absolute path ``C:\Users\python\test\helloWorld.py`` containing only the line ``print("Hello World")``, this should look *something* like this in your **Miniforge Prompt**:
 
-      .. image:: /os/gifs/PS/runPython.gif
+      .. image:: /os/gifs/MiniforgePrompt/runPython.gif
          :width: 100%
          :align: center
 
@@ -170,9 +170,9 @@ Printing Working Directory
       .. tab-item:: {{ windows }}
          :sync: windows
 
-         Use the command ``pwd`` to print your current working directory. This tells you where in your file system, the terminal is operating.
+         Use the command ``cd`` to print your current working directory. This tells you where in your file system, the Miniforge Prompt is operating.
 
-         .. image:: /os/gifs/PS/pwd.gif
+         .. image:: /os/gifs/MiniforgePrompt/pwd.gif
             :width: 100%
             :align: center
 
@@ -196,9 +196,10 @@ Seeing What is in a Directory
       .. tab-item:: {{ windows }}
          :sync: windows
 
-         Use the command ``ls`` to print everything in the current working directory
+         Use the command ``dir`` to print everything in the current working directory.
+         To include hidden files and folders as well, use ``dir /a``.
 
-         .. image:: /os/gifs/PS/ls.gif
+         .. image:: /os/gifs/MiniforgePrompt/ls.gif
             :width: 100%
             :align: center
 
@@ -226,7 +227,7 @@ Changing Directories
          ``cd MyFolder`` in order to move to the folder named ``MyFolder``
          The command ``cd ..`` can be used to move backwards by one directory.
 
-         .. image:: /os/gifs/PS/cd.gif
+         .. image:: /os/gifs/MiniforgePrompt/cd.gif
             :width: 100%
             :align: center
 
@@ -254,10 +255,11 @@ Creating a Folder
       .. tab-item:: {{ windows }}
          :sync: windows
 
-         Use ``mkdir`` followed by the desired name of a new folder to create a new folder in the current working directory. For example ``mkdir NewPythonFolder`` will create a new folder with the name ``NewPythonFolder`` in the current working directory
+         Use ``mkdir`` followed by the desired name of a new folder to create a new folder in the current working directory. For example ``mkdir NewPythonFolder`` will create a new folder with the name ``NewPythonFolder`` in the current working directory.
+         Use ``dir`` to verify that the new folder was created.
 
 
-         .. image:: /os/gifs/PS/mkdir.gif
+         .. image:: /os/gifs/MiniforgePrompt/mkdir.gif
             :width: 100%
             :align: center
 
@@ -282,10 +284,11 @@ Removing a Folder
       .. tab-item:: {{ windows }}
          :sync: windows
 
-         | ``rm -r`` followed by a folder name, will remove the given folder.
-         | For example ``rm -r NewPythonFolder`` will remove the folder named ``NewPythonFolder``
+         | ``rmdir /s`` followed by a folder name, will remove the given folder.
+         | For example ``rmdir /s NewPythonFolder`` will remove the folder named ``NewPythonFolder``.
+         | The Miniforge Prompt will ask you to confirm; type ``Y`` and press :kbd:`Enter`.
 
-         .. image:: /os/gifs/PS/rm.gif
+         .. image:: /os/gifs/MiniforgePrompt/rm.gif
             :width: 100%
             :align: center
 
@@ -310,7 +313,7 @@ Clearing output
       .. tab-item:: {{ windows }}
          :sync: windows
 
-         ``clear`` will clear all output from the terminal
+         ``cls`` will clear all output from the Miniforge Prompt
 
 
       .. tab-item:: {{ macos }}
