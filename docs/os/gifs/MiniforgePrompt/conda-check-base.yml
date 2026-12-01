@@ -1,0 +1,8 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 5
+
+records:
+  - delay: 4000
+    content: "\e[?25l\e[2J\e[m\e[HMicrosoft Windows [Version 10.0.22621.2715]\r\n(c) Microsoft Corporation. All rights reserved.\r\n\r\n(base) C:\\Users\\python>\e[?25h"

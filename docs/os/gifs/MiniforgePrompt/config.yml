@@ -1,0 +1,19 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Solid frame in the default cmd.exe (Campbell) background colour
+  frameBox:
+    type: solid
+    title: null
+    style:
+      backgroundColor: rgb(12, 12, 12)
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  # Miniforge Prompt is a cmd.exe shortcut that starts with (base) active
+  command: cmd.exe
+
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\python\test
