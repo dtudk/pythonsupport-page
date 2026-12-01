@@ -56,7 +56,7 @@ Each operating system opens terminals in a different way.
 
       This should open a **Terminal** looking *something* like this:
 
-      .. image:: /os/gifs/Unix/terminal.gif
+      .. image:: /os/gifs/macOS/terminal.gif
          :width: 100%
          :align: center
 
@@ -87,7 +87,7 @@ Opening Python in a Terminal
 
       This should look *something* like this in your **Terminal**:
 
-      .. image:: /os/gifs/Unix/openPython.gif
+      .. image:: /os/gifs/macOS/openPython.gif
          :width: 100%
          :align: center
 
@@ -123,7 +123,7 @@ Exiting Python in a Terminal
 
       This should look *something* like this in your **Terminal**:
 
-      .. image:: /os/gifs/Unix/exitPython.gif
+      .. image:: /os/gifs/macOS/exitPython.gif
          :width: 100%
          :align: center
 
@@ -154,7 +154,7 @@ Running a Python script in the Terminal
 
       For example, if you wanted to run a script that has the absolute path ``/Users/yourname/Desktop/helloWorld.py`` containing only the line ``print("Hello World")``, this should look *something* like this in your **Terminal**:
 
-      .. image:: /os/gifs/Unix/runPython.gif
+      .. image:: /os/gifs/macOS/runPython.gif
          :width: 100%
          :align: center
 
@@ -181,7 +181,7 @@ Printing Working Directory
 
          Use the command ``pwd`` to print your current working directory. This tells you where in your file system, the terminal is operating.
 
-         .. image:: /os/gifs/Unix/pwd.gif
+         .. image:: /os/gifs/macOS/pwd.gif
             :width: 100%
             :align: center
 
@@ -208,7 +208,7 @@ Seeing What is in a Directory
 
          Use the command ``ls`` to print everything in the current working directory
 
-         .. image:: /os/gifs/Unix/ls.gif
+         .. image:: /os/gifs/macOS/ls.gif
             :width: 100%
             :align: center
 
@@ -239,7 +239,7 @@ Changing Directories
          ``cd MyFolder`` in order to move to the a folder named ``MyFolder``
          The command ``cd ..`` can be used to move backwards by one directory
 
-         .. image:: /os/gifs/Unix/cd.gif
+         .. image:: /os/gifs/macOS/cd.gif
             :width: 100%
             :align: center
 
@@ -269,7 +269,7 @@ Creating a Folder
          Use ``mkdir`` followed by the desired name of a new folder to create a new folder in the current working directory. For example ``mkdir NewPythonFolder`` will create a new folder with the name ``NewPythonFolder`` in the current working directory
 
 
-         .. image:: /os/gifs/Unix/mkdir.gif
+         .. image:: /os/gifs/macOS/mkdir.gif
             :width: 100%
             :align: center
 
@@ -298,7 +298,7 @@ Removing a Folder
          | ``rm -r`` followed by a folder name, will remove the given folder.
          | For example ``rm -r NewPythonFolder`` will remove the folder named ``NewPythonFolder``
 
-         .. image:: /os/gifs/Unix/rm.gif
+         .. image:: /os/gifs/macOS/rm.gif
             :width: 100%
             :align: center
 

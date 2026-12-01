@@ -20,7 +20,7 @@ Verify that your installation is successful by following these steps:
 
    .. card::
 
-      .. image:: /os/gifs/Unix/conda-check-base.gif
+      .. image:: /os/gifs/macOS/conda-check-base.gif
          :width: 100%
          :align: center
 
