@@ -1,0 +1,34 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 10
+
+records:
+  - delay: 100
+    content: "\r(base) python@MacBook test % "
+  - delay: 2500
+    content: p
+  - delay: 100
+    content: 'y'
+  - delay: 100
+    content: t
+  - delay: 100
+    content: h
+  - delay: 100
+    content: o
+  - delay: 100
+    content: 'n'
+  - delay: 100
+    content: ' '    
+  - delay: 1000
+    content: '/Users/yourname/Desktop/helloWorld.py'
+  - delay: 100
+    content: "\r\n"
+  - delay: 100
+    content: 'Hello World'   
+  - delay: 100
+    content: "\r\n"     
+  - delay: 100
+    content: "(base) python@MacBook test % "
+  - delay: 7000
+    content: "\e[?25h"

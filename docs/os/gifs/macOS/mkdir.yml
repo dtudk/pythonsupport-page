@@ -1,0 +1,60 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 5
+
+records:
+  - delay: 100
+    content: "\r(base) python@MacBook test % "
+  - delay: 2500
+    content: m
+  - delay: 100
+    content: k
+  - delay: 100
+    content: d
+  - delay: 100
+    content: i
+  - delay: 100
+    content: r
+  - delay: 100
+    content: ' '
+  - delay: 400
+    content: N
+  - delay: 100
+    content: e
+  - delay: 100
+    content: w
+  - delay: 100
+    content: P
+  - delay: 100
+    content: y
+  - delay: 100
+    content: t
+  - delay: 100
+    content: h
+  - delay: 100
+    content: o
+  - delay: 100
+    content: n
+  - delay: 100
+    content: F
+  - delay: 100
+    content: o
+  - delay: 100
+    content: l
+  - delay: 100
+    content: d
+  - delay: 100
+    content: e
+  - delay: 100
+    content: r
+  - delay: 100
+    content: "\r\n\r(base) python@MacBook test % "
+  - delay: 2500
+    content: l
+  - delay: 100
+    content: s
+  - delay: 100
+    content: "\r\n\rMyFile.txt  MyFolder1  MyFolder2  MyScript.py  NewPythonFolder\r\n(base) python@MacBook test % "
+  - delay: 4000
+    content: "\e[?25h"

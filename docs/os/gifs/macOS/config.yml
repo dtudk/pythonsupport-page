@@ -1,0 +1,25 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # macOS Terminal.app window (title bar with the three window buttons)
+  frameBox:
+    type: window
+    title: "test — -zsh"
+    style:
+      border: 0px black solid
+      boxShadow: none
+      margin: 0px
+
+  # Dark Terminal.app "Basic" profile colours
+  theme:
+    background: "#1e1e1e"
+    foreground: "#f2f2f2"
+    cursor: "#f2f2f2"
+
+  # Specify a command to be executed
+  # zsh is the default shell on macOS (since Catalina)
+  command: /bin/zsh -l
+
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /Users/python/test
