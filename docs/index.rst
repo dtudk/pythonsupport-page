@@ -7,8 +7,8 @@
 
 .. Temporary extra open information
 
-.. .. article-info::
-   :author: Closed in exam period until the Autumn semester.
+.. article-info::
+   :author: Closed until the Spring semester.
    :date: Closed
    :class-container: sd-text-center sd-p-2 sd-outline-primary sd-bg-primary sd-text-light sd-rounded-2 sd-shadow-md sd-animate-grow50
 
@@ -24,7 +24,7 @@
    :read-time: :fas:`less-than` 20 min
    :class-container: sd-text-center sd-width-75 sd-p-2 sd-outline-primary-highlight sd-bg-primary sd-text-light sd-rounded-2 sd-shadow-md sd-animate-grow50
 
-.. button-link:: ./workshops/index.html
+.. .. button-link:: ./workshops/index.html
    :ref-type: ref
    :outline:
    :shadow:
@@ -131,13 +131,14 @@ The office is *only* open during the 13 semester weeks, we are closed
 on holidays, 3-week periods and during exams.
 
 .. article-info::
-   :author: Closed during the Autumn break! Week 42.
-   :date: 12th of October -- 16th of October
+   :author: Closed until Spring semester!
+   :date: 7th of December -- 29th of January
    :class-container: sd-text-center sd-p-2 sd-outline-primary sd-bg-primary sd-text-light sd-rounded-2 sd-shadow-md sd-animate-grow50
 
-.. include:: /timetable/timetables.rst
+.. .. include:: /timetable/timetables.rst
 
-*Available via online channels (e-mail and Discord) during office hours.*
+*Available via online channels (e-mail and Discord) during office hours in 13 week
+semesters.*
 
 
 .. toctree::
