@@ -1,0 +1,28 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 7
+
+records:
+  - delay: 100
+    content: "\r(base) python@MacBook test % "
+  - delay: 2500
+    content: l
+  - delay: 100
+    content: s
+  - delay: 100
+    content: "\r\n\rMyFile.txt  MyFolder1  MyFolder2  MyNewPythonFolder  MyScript.py\r\n(base) python@MacBook test % "
+  - delay: 2000
+    content: l
+  - delay: 100
+    content: s
+  - delay: 100
+    content: ' '
+  - delay: 400
+    content: '-'
+  - delay: 100
+    content: a
+  - delay: 100
+    content: "\r\n\r.   MyFile.txt  MyFolder2      .myhiddenfolder    MyScript.py\r\n..  MyFolder1   .myhiddenfile  MyNewPythonFolder\r\n(base) python@MacBook test % "
+  - delay: 4000
+    content: "\e[?25h"

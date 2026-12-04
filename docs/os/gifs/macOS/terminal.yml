@@ -1,0 +1,10 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 7
+
+records:
+  - delay: 4000
+    content: "\r(base) python@MacBook test % "
+  - delay: 4000
+    content: "\e[?25h"

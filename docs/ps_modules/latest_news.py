@@ -78,8 +78,10 @@ def _meta(doc: nodes.document) -> Dict[str, str]:
             out[name] = val
     return out
 
-def parse_article(path: Path) -> Article:
-    doc = publish_doctree(path.read_text(encoding="utf-8"))
+def parse_article(path: Path, env=None) -> Article:
+    # Sphinx roles in articles (e.g. sphinx-design icons) need the env
+    overrides = {"env": env} if env is not None else None
+    doc = publish_doctree(path.read_text(encoding="utf-8"), settings_overrides=overrides)
     meta = _meta(doc)
 
     title = (meta.get("title") or path.stem).strip()
@@ -161,8 +163,8 @@ def render_carousel(posts: Iterable[Article]) -> str:
 
     return "\n\n".join(parts) + "\n"
 
-def render_tabset(dir_path: Path) -> str:
-    all_posts, all_keywords = build_index(dir_path, keyword_filter=None)
+def render_tabset(dir_path: Path, env=None) -> str:
+    all_posts, all_keywords = build_index(dir_path, keyword_filter=None, env=env)
 
     title = """\
 Latest News
@@ -183,7 +185,7 @@ Latest News
 
 # ------------------------------ Indexing (single pass) ------------------------
 def build_index(
-    dir_path: Path, keyword_filter: Optional[str] = None
+    dir_path: Path, keyword_filter: Optional[str] = None, env=None
 ) -> Tuple[List[Article], List[str]]:
     """Scan once; return (articles_sorted_desc_by_date, all_keywords_sorted)."""
     articles: List[Article] = []
@@ -191,7 +193,7 @@ def build_index(
     today = datetime.today()
 
     for p in sorted(dir_path.glob("*.rst")):
-        a = parse_article(p)
+        a = parse_article(p, env=env)
         if today > a.hide_date:
             print(f"latest-news: hiding {a.title}")
             continue
@@ -213,5 +215,5 @@ def create_news_carousel(app) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     (out_dir / "latest-news.rst").write_text(
-        render_tabset(news_dir), encoding="utf-8"
+        render_tabset(news_dir, env=app.env), encoding="utf-8"
     )

@@ -1,0 +1,82 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+  cols: 100
+  rows: 10
+
+records:
+  - delay: 100
+    content: "\r(base) python@MacBook test % "
+  - delay: 2500
+    content: p
+  - delay: 100
+    content: 'y'
+  - delay: 100
+    content: t
+  - delay: 100
+    content: h
+  - delay: 100
+    content: o
+  - delay: 100
+    content: 'n'
+  - delay: 100
+    content: '3'
+  - delay: 100
+    content: ' '
+  - delay: 400
+    content: '-'
+  - delay: 100
+    content: '-'
+  - delay: 100
+    content: v
+  - delay: 100
+    content: e
+  - delay: 100
+    content: r
+  - delay: 100
+    content: s
+  - delay: 100
+    content: i
+  - delay: 100
+    content: o
+  - delay: 100
+    content: 'n'
+  - delay: 100
+    content: "\r\n\rPython {{ python_version_full }}\r\n(base) python@MacBook test % "
+  - delay: 2500
+    content: p
+  - delay: 100
+    content: 'y'
+  - delay: 100
+    content: t
+  - delay: 100
+    content: h
+  - delay: 100
+    content: o
+  - delay: 100
+    content: 'n'
+  - delay: 100
+    content: '3'
+  - delay: 100
+    content: "\r\n\r"
+  - delay: 1000
+    content: "Python {{ python_version_full }} | packaged by conda-forge | (main, Oct  7 2025, 20:28:40) [Clang 19.1.7 ] on darwin\r\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\r\n"
+  - delay: 100
+    content: '>>> '
+  - delay: 2500
+    content: e
+  - delay: 100
+    content: x
+  - delay: 100
+    content: i
+  - delay: 100
+    content: t
+  - delay: 100
+    content: (
+  - delay: 100
+    content: )
+  - delay: 100
+    content: "\r\n"
+  - delay: 1000
+    content: "(base) python@MacBook test % "
+  - delay: 4000
+    content: "\e[?25h"
